@@ -1,0 +1,7 @@
+4. Klinika Weterynaryjna (Umawianie wizyt)
+Baza danych: Lekarz (specjalizacja), Wizyta (data, godzina, czas trwania, pacjent).
+Webowe UI: Widok wyboru lekarza i formularz rezerwacji terminu wizyty.
+Algorytm: Weryfikacja nakładania się terminów (tzw. overlapping). Algorytm sprawdza, czy nowa wizyta o zadanym czasie trwania nie nachodzi na żadną już istniejącą wizytę u danego lekarza.
+REST + Swagger: Endpoint GET do pobierania grafiku wybranego lekarza na dany dzień.
+Security: Wymagane logowanie do umówienia wizyty, panel Admina dla weterynarzy.
+Test: Testy weryfikujące poprawność wykrywania kolizji czasowych (daty nachodzące na siebie).
